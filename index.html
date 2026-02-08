@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- MOBILE SUPPORT -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>💗 For You</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Cute font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="hearts">
+    <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span>
+  </div>
+
+  <div class="game-container">
+    <!-- INTRO PAGE -->
+   <div class="layer active intro-layer">
+      <h1>HI BABY! 💗</h1>
+      <button onclick="nextLayer()">Tap me</button>
+   </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- LEVEL 1 QUESTIONS -->
+    <div class="layer">
+      <p>Main Tere, Main Tere, Kadamon Mein Rakh Du..</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p> Kabhi jo baadal barse  main dekhoon ...</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Tum Hi Ho, Ab Tum Hi Ho .....</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Kaise hua, kaise hua…</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <!-- LEVEL 1 MESSAGE -->
+    <div class="layer message-layer">
+      <h3>Hiii babyyy I misss youu so muchh, last night I was reliving every moment we spent together our first kiss which was a peck than our first makeout ,
+         our kiss in your kitchen during sunset , kiss in the office lift , 
+         makeout on the beach where it felt we were alone in this world and the time should never end. Our last kisss in the empty theatre. 
+         I miss everything , being with you is my favourite thing 🤍🤍🤍🤍 💗</h3>
+      <button onclick="nextLayer()">Continue</button>
+    </div>
+
+    <!-- LEVEL 2 QUESTIONS -->
+    <div class="layer">
+      <p>Main agar kahoon tumsa haseen…</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Yaara Teri Kahani Mein Hoo Jikar Mera....</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Nazm nazm sa mere honton pe thehar ja…</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Hasi ban gaye… tum mere aasman…</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <!-- LEVEL 2 MESSAGE -->
+    <div class="layer message-layer">
+      <h3>Every day with you is so much fun, and I cherish every moment we share. There are times when I can’t think of anything else but you. Your presence in my life has been a gift beyond words.
+         You truly are the best thing that has ever been mine.🩷🩷🩷</h3>
+      <button onclick="nextLayer()">Continue</button>
+    </div>
+
+    <!-- LEVEL 3 QUESTIONS -->
+    <div class="layer">
+      <p>Nigaahon mein dekho meri jo hai bas gaya...</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Dil ibaadat kar raha hai
+      dhadakane meri sun...</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Main rang sharbaton ka…</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <div class="layer">
+      <p>Jaaun main ab jab jis jagah....</p>
+      <input type="text" oninput="checkInput(this)">
+      <button disabled onclick="nextLayer()">Submit</button>
+    </div>
+
+    <!-- FINAL MESSAGE -->
+    <div class="layer message-layer">
+      <h3>
+        I’m genuinely glad I met you 💖<br>
+        Happy Valentine’s Day
+      </h3>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

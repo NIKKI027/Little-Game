@@ -1,0 +1,184 @@
+*{
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffd6e8, #ffeef6);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  
+  align-items: flex-start;
+  padding-top: 80px;
+}
+
+.game-container {
+  width: 92%;
+  max-width: 420px;
+  position: relative;
+
+  /* ADD THESE */
+  margin: 0 auto;
+}
+
+/* FLOATING HEARTS */
+.hearts {
+  pointer-events: none;
+}
+
+.hearts span {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.6;
+}
+
+.hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.hearts span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.hearts span:nth-child(3) { left: 50%; animation-delay: 4s; }
+.hearts span:nth-child(4) { left: 70%; animation-delay: 1s; }
+.hearts span:nth-child(5) { left: 90%; animation-delay: 3s; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* PROGRESS BAR */
+.progress-container {
+  width: 100%;
+  height: 14px;
+  background: #f5b5cf;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 24px;
+   width: 100%;
+  margin: 0 auto 24px auto;  /* center + bottom space */
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(120deg, #ff5fa2, #ff8fc7, #ffd1e8);
+  transition: width 0.8s ease;
+  box-shadow: 0 0 12px rgba(255, 95, 162, 0.7);
+  position: relative;
+}
+
+.progress-bar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.8), transparent);
+  animation: shine 2s infinite;
+}
+
+@keyframes shine {
+  from { left: -40%; }
+  to { left: 120%; }
+}
+
+/* LAYERS */
+.layer {
+   background: #fff;
+  border-radius: 22px;
+  padding: 26px 18px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(255, 120, 170, 0.25);
+
+  position: absolute;
+
+  /* ADD THESE ↓↓↓ */
+  top: 40px;          /* space below progress bar */
+  left: 0;
+  right: 0;
+  margin: auto;       /* horizontal centering */
+  max-width: 420px;   /* prevent stretching on PC */
+
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(60%);
+  transition: 0.45s ease;
+
+}
+
+.layer.active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+/* MESSAGE SCREEN */
+.message-layer {
+  background: linear-gradient(135deg, #ff9fcf, #ffd1e8);
+  box-shadow: 0 0 40px rgba(255, 120, 170, 0.8);
+}
+
+/* TEXT */
+p {
+  font-size: 18px;
+  line-height: 1.4;
+  color: #444;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid #ffc0da;
+  margin: 18px 0;
+  font-size: 16px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  background: #ff5fa2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+/* SMALL PHONES */
+@media (max-width: 360px) {
+  p { font-size: 16px; }
+  .layer { padding: 22px 14px; }
+}
+/* INTRO SCREEN */
+.intro-layer {
+  background: transparent;
+  box-shadow: none;
+}
+
+.intro-layer h1 {
+  font-size: 42px;
+  color: #ff5fa2;
+  margin-bottom: 30px;
+}
+
+.intro-layer button {
+  width: auto;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 30px;
+  background: #ff5fa2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255, 95, 162, 0.4);
+}
